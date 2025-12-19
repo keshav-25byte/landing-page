@@ -41,7 +41,7 @@ h1 {
   font-weight: 900;
 }
 
-p {
+.Heropara {
   color: #e5e7eb;
   font-size: 18px;
 }
@@ -81,31 +81,52 @@ button {
   padding-left: 200px;
   padding-right: 200px;
   padding-top: 20px;
+  padding-bottom: 50px;
   gap: 60px;
 }
 
 h2 {
-    color: #1F2937;
-    font-size: 36px;
-    font-weight: 900;
+  color: #1f2937;
+  font-size: 36px;
+  font-weight: 900;
 }
 
 img {
-    width: 100px;
-    border-radius: 20px;
-    border-color: #3b82f6;
+  width: 100px;
+  border-radius: 20px;
+  border-color: #3b82f6;
 }
 
 .imageInfo {
-    display: flex;
-    gap: 16px;
-    align-items: center;
-    justify-content: space-around;
+  display: flex;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-around;
 }
 
 figure {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.Page3 {
+  background-color: #e5e7eb;
+  padding-left: 200px;
+  padding-right: 200px;
+  padding-top: 100px;
+  padding-bottom: 100px;
+}
+
+.quote{
+    font-size: 36px;
+    font-weight: 300;
+    color: #1F2837;
+    font-variant: italic;
+}
+
+.source{
+    text-align: right;
+    font-size: 28px;
 }
